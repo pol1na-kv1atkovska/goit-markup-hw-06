@@ -33,10 +33,9 @@
   transform: translateX(-50%) translateY(-70%);
   opacity: 0;
 
-  max-width: 408px;
+  max-width: 288px;
   width: 100%;
-  min-height: 582px;
-  padding: 72px 24px 24px;
+  padding: 72px 16px 24px;
   border-radius: 4px;
 
   box-shadow:
@@ -47,6 +46,14 @@
 
   transition: 300ms ease-out 0 ms;
   transition-property: transform, opacity;
+}
+
+@media only screen and (min-width: 768px) {
+  .modal {
+    max-width: 408px;
+    min-height: 582px;
+    padding: 72px 24px 24px;
+  }
 }
 
 .modal-overlay.is-open .modal {
@@ -200,20 +207,24 @@
 }
 
 .modal-form-policy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
   font-size: 12px;
-  line-height: 1.16667;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
 }
 
 .modal-form-checkbox {
+  flex-shrink: 0;
   display: inline-flex;
   justify-content: center;
   align-items: center;
 
   width: 16px;
   height: 16px;
-  margin-right: 8px;
 
   border: 0.88px solid rgba(46, 47, 66, 0.4);
   border-radius: 2px;
