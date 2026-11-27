@@ -36,6 +36,9 @@
 
   background-color: #ffffff;
 
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
   transition: 300ms ease-out;
   transition-property: transform;
   z-index: 2;
@@ -43,6 +46,9 @@
 
 .mobile-menu.is-open {
   transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 @media only screen and (min-width: 768px) {
@@ -59,16 +65,17 @@
   padding: 72px 16px 40px;
 }
 
-.mobile-menu-list {
+.mobile-menu-nav {
   margin-bottom: auto;
 }
+
 .mobile-menu-item:not(:last-child) {
   margin-bottom: 40px;
 }
 .mobile-menu-link {
   font-weight: 700;
   font-size: 36px;
-  line-height: 1.1;
+  line-height: 1.11;
   letter-spacing: 0.02em;
   color: #2e2f42;
 }
@@ -102,7 +109,7 @@
 }
 
 .mobile-menu-address-link.active {
-  color: #404bbf;
+  color: #4d5ae5;
 }
 
 .mobile-menu .socials-light {
